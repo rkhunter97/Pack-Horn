@@ -11,9 +11,10 @@ https://www.diyaudio.com/community/threads/proof-that-anyone-can-unity-horn.4265
 6) M4 12mm machine screws
 7) Ahesives (JBWeld Body filler, Epoxy, or super glue)
 
-(optional)
-TSA8804 or other DSP related amplification
-Polyfill Batting
+(optional) 
+
+8) TSA8804 or other DSP related amplification
+9) Polyfill Batting 
 
 # Printing and Assembly
 The horn should fit fine on most standard 250mmx250mm, printer beds. I prefer to use PTEG for this, but PLA is also fine for indoors. Each horn half is designed to use almost an entire roll of filament using an .8mm nozzle. I usually set wall-thickness/perimeter-walls to 5 or greater and a gyroid infill of around 20%. The infill % is not as important as wall thickness, which provides the rigidity. It might also be useful to use a wide brim to prevent warping and aid the assembly process.
