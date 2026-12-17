@@ -39,7 +39,7 @@ As always, use caution when working with line-level signals and electrical equip
 
 # Non-Commercial Use License
 
-**Copyright © [Year] [Your Name]. All Rights Reserved.**
+**Copyright © 2026 Jacob Hall. All Rights Reserved.**
 
 This design and all associated files, documentation, and derivative works are provided under the following terms:
 
